@@ -1,0 +1,1 @@
+Yavin 4 is a densly populated planet of various trees and buildings, including [[Jedi Temple]]s.
