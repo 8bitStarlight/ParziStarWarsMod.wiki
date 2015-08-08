@@ -1,0 +1,1 @@
+Water Droplets are the condensed output of [[Moisture Vaporator]]s that can be crafted into a bucket of water much like ingots into a block.
