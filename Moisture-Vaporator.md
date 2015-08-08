@@ -1,0 +1,1 @@
+Moisture Vaporators are machines native to [[Tatooine]] that, over time, condense airborne water into [[Water Droplet]]s which can then be turned into buckets of water.
