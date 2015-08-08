@@ -1,0 +1,1 @@
+Tatooine Colonies are small groupings of [[Tatooine Homestead]]s
