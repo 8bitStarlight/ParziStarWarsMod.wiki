@@ -1,0 +1,1 @@
+Mos Eisley is the city of [[Tatooine]] in which the player lands upon entry. There, they can expect to find [[Moisture Vaporator]]s, shops, bars, clubs, homes and cantinas.
