@@ -11,6 +11,8 @@ There are 20+ blasters in PSWM and they are divided into type and trilogy.  Each
 3. DH-17
 4. Scout Blaster Pistol
 5. Defender Sporting Blaster
+6. SE-14C
+7. DL-21
 
 *Blaster Rifles*
 
@@ -18,7 +20,8 @@ There are 20+ blasters in PSWM and they are divided into type and trilogy.  Each
 2. EE-3
 3. Ionization Blaster
 4. A-280
-5. Uhh idk
+5. Wookiee Bowcaster
+6. Tusken Cycler
 
 *Heavy Blaster Rifles*
 
