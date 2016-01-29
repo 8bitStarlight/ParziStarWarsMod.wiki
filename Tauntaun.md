@@ -1,1 +1,0 @@
-Tauntauns are tamable and ride-able animals native to [[Hoth]].
