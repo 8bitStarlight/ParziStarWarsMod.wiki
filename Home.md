@@ -15,11 +15,10 @@ Table of Contents:
      A.) [[ Rebel ]]    
      B.) [[ Imperial ]]    
      C.) [[ Jedi Robes ]]    
-          1.) [[ Force Powers ]]
 
-4. Mobs
+4. [[ Mobs ]]    
 
-5. Vehicles
+5. [[ Vehicles ]]    
      A.) Flying
           1.) Rebel
           2.) Imperial
