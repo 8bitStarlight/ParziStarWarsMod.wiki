@@ -6,4 +6,4 @@ Hyperdrives are the mechanism by which you travel to other planets.  Each planet
 
 There is only 1 craftable Hyperdrive and therefore 1 planet you must travel to first when starting your journey away from Earth.  Tatooine is the only planet that the player is required to go to and the recipe for the Tatooine Hyperdrive can be seen below.
 
-To use a Hyperdrive press sneak and right-click.
+**To use a Hyperdrive press sneak and right-click.**
