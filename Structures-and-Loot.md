@@ -9,7 +9,7 @@ Every planet has specific structures and loot associated with it.  See below for
 1. Mos Eisley
 2. Small Homestead
 3. Large Homestead
-4. Tusken Raider Villages *Coming Soon*
+*4. Tusken Raider Villages Coming Soon*
 
 *Hoth*
 
@@ -18,7 +18,7 @@ Every planet has specific structures and loot associated with it.  See below for
 *Endor*
 
 1. Shield Generator Base
-2. Ewok Villages *Coming Soon*
+*2. Ewok Villages Coming Soon*
 
 *Yavin 4*
 
@@ -26,12 +26,12 @@ Every planet has specific structures and loot associated with it.  See below for
 
 *Kashyyyk*
 
-1. Wookiee Villages *Coming Soon*
+*1. Wookiee Villages Coming Soon*
 
 *Dagobah*
 
-1. Yoda's Hut/Tree *Coming Soon*
+*1. Yoda's Hut/Tree Coming Soon*
 
 *Ilum*
 
-1. Ancient Jedi Temple *Coming Soon*
+*1. Ancient Jedi Temple Coming Soon*
