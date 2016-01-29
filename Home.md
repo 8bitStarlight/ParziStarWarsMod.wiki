@@ -6,8 +6,8 @@ Table of Contents:
 
 1. [[ Hyperdrives and Intergalactic Travel ]]
 
-2. Weapons
-     A.) Blasters
+2. [[ Weapons ]]
+     A.) [[ Blasters ]]
      B.) Melee Weapons (not Lightsabers)
      B.) Lightsabers
 
