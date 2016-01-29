@@ -11,11 +11,11 @@ Table of Contents:
      B.) [[ Melee Weapons (not Lightsabers) ]]    
      B.) [[ Lightsabers ]]    
 
-3. Armors
-     A.) Rebel
-     B.) Imperial
-     C.) Jedi Robes
-          1.) Force Powers
+3. [[ Armors ]]    
+     A.) [[ Rebel ]]    
+     B.) [[ Imperial ]]    
+     C.) [[ Jedi Robes ]]    
+          1.) [[ Force Powers ]]
 
 4. Mobs
 
