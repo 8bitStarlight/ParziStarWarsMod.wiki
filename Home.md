@@ -30,5 +30,5 @@ Table of Contents:
 7. [[ Foods ]]    
 
 8. [[ NPC Interaction ]]    
-     A.) [[ Merchants ]]
-     B.) [[ Questing ]]
+     A.) [[ Merchants ]]    
+     B.) [[ Questing ]]    
