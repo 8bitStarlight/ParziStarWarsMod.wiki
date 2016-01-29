@@ -1,3 +1,5 @@
+**This wiki is not complete, any and all information could be inaccurate or non-existent**
+
 Welcome to the Parzi's Star Wars Mod wiki!
 
 We try to keep this as updated and as clear as possible, but if you feel like this isn't updated or clear please let us know and we will make changes accordingly.  There are differences between the content of the respective Trilogies and all of that information is separated and defined under the overall headings in the table of contents.      
