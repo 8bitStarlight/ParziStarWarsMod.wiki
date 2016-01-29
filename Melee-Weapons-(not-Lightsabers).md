@@ -1,3 +1,7 @@
 Melee Weapons (not Lightsabers)
 
-*Coming Soon*
+There are a few non-Blaster and non-Lightsaber weapons available to use in the PSWM universe.  See below for a list of these weapons.
+
+1. Gaffi Stick: dropped by Tusken Raiders
+2. Gamorrean Ax: dropped by Gamorrean Guards
+3. Ewok Spear: Dropped by.. Well you can probably guess
