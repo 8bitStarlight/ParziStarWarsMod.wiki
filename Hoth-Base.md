@@ -1,1 +1,0 @@
-Hoth Bases are generator-like structures that occur naturally on [[Hoth]]. They contain [[Loot]] chests.
