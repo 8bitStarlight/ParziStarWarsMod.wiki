@@ -4,7 +4,7 @@ We try to keep this as updated and as clear as possible, but if you feel like th
 
 Table of Contents:
 
-1. [[Hyperdrives and Intergalactic Travel]]
+1. [[ Hyperdrives and Intergalactic Travel ]]    
 
 2. [[ Weapons ]]    
      A.) [[ Blasters ]]    
@@ -19,21 +19,16 @@ Table of Contents:
 4. [[ Mobs ]]    
 
 5. [[ Vehicles ]]    
-     A.) Flying
-          1.) Rebel
-          2.) Imperial
-          3.) Misc
-     B.) Ground
-          1.) Imperial
-          2.) Misc
+     A.) [[ Flying ]]    
+     B.) [[ Ground ]]    
 
-6. Decoration Blocks
-     A.) Rebel
-     B.) Imperial
-     C.) Misc
+6. [[ Decoration Blocks ]]    
+     A.) [[ Rebel ]]    
+     B.) [[ Imperial ]]    
+     C.) [[ Misc ]]    
 
-7. Foods
+7. [[ Foods ]]    
 
-8. NPC Interaction
-     A.) Merchants
-     B.) Questing
+8. [[ NPC Interaction ]]    
+     A.) [[ Merchants ]]
+     B.) [[ Questing ]]
