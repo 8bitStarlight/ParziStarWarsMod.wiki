@@ -1,1 +1,0 @@
-Hoth is a very mountainous planet, home to [[Tauntaun]]s and [[Hoth Base]]s.
