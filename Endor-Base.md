@@ -1,1 +1,0 @@
-Endor Bases are natural structures on [[Endor]] that contain [[Loot]] Chests.
