@@ -8,7 +8,7 @@ Every planet has specific structures and loot associated with it.  See below for
 
 1. Mos Eisley
 2. Small Homestead
-3. Large Homestead
+3. Large Homestead    
 *4. Tusken Raider Villages Coming Soon*
 
 *Hoth*
@@ -17,7 +17,7 @@ Every planet has specific structures and loot associated with it.  See below for
 
 *Endor*
 
-1. Shield Generator Base
+1. Shield Generator Base    
 *2. Ewok Villages Coming Soon*
 
 *Yavin 4*
