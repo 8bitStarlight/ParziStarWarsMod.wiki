@@ -1,1 +1,0 @@
-Wookiees are the native species of [[Kashyyyk]]. Watch out for their bowcaster!
