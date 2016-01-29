@@ -10,29 +10,31 @@ Table of Contents:
    
 2. [[ Planets ]]   
     
-3. [[ Weapons ]]    
+3. [[ Structures and Loot ]]    
+    
+4. [[ Weapons ]]    
      A.) [[ Blasters ]]    
      B.) [[ Melee Weapons (not Lightsabers) ]]    
      B.) [[ Lightsabers ]]    
 
-4. [[ Armors ]]    
+5. [[ Armors ]]    
      A.) [[ Rebel Armors]]    
      B.) [[ Imperial Armors]]    
      C.) [[ Jedi Robes ]]    
 
-5. [[ Mobs ]]    
+6. [[ Mobs ]]    
 
-6. [[ Vehicles ]]    
+7. [[ Vehicles ]]    
      A.) [[ Flying Vehicles]]    
      B.) [[ Ground Vehicles]]    
 
-7. [[ Decoration/Special Blocks ]]    
+8. [[ Decoration/Special Blocks ]]    
      A.) [[ Rebel Blocks]]    
      B.) [[ Imperial Blocks]]    
      C.) [[ Misc Blocks]]    
 
-8. [[ Foods ]]    
+9. [[ Foods ]]    
 
-9. [[ NPC Interaction ]]    
+10. [[ NPC Interaction ]]    
      A.) [[ Merchants ]]    
      B.) [[ NPC Questing ]]    
