@@ -7,30 +7,32 @@ We try to keep this as updated and as clear as possible, but if you feel like th
 Table of Contents:
 
 1. [[ Hyperdrives and Intergalactic Travel ]]    
-
-2. [[ Weapons ]]    
+   
+2. [[ Planets ]]   
+    
+3. [[ Weapons ]]    
      A.) [[ Blasters ]]    
      B.) [[ Melee Weapons (not Lightsabers) ]]    
      B.) [[ Lightsabers ]]    
 
-3. [[ Armors ]]    
+4. [[ Armors ]]    
      A.) [[ Rebel Armors]]    
      B.) [[ Imperial Armors]]    
      C.) [[ Jedi Robes ]]    
 
-4. [[ Mobs ]]    
+5. [[ Mobs ]]    
 
-5. [[ Vehicles ]]    
+6. [[ Vehicles ]]    
      A.) [[ Flying Vehicles]]    
      B.) [[ Ground Vehicles]]    
 
-6. [[ Decoration/Special Blocks ]]    
+7. [[ Decoration/Special Blocks ]]    
      A.) [[ Rebel Blocks]]    
      B.) [[ Imperial Blocks]]    
      C.) [[ Misc Blocks]]    
 
-7. [[ Foods ]]    
+8. [[ Foods ]]    
 
-8. [[ NPC Interaction ]]    
+9. [[ NPC Interaction ]]    
      A.) [[ Merchants ]]    
      B.) [[ NPC Questing ]]    
