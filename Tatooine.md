@@ -1,1 +1,0 @@
-Tatooine has a generally flat landscape containing no bodies of water. There are three "structures" that spawn on Tatoine, those being [[Tatooine Homestead]]s, [[Moisture Vaporator]]s and [[Tatooine Colonies|Tatooine Colony]].
