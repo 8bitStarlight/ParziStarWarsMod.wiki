@@ -1,1 +1,0 @@
-Kashyyyk is the home planet of [[Wookiee]]s and their [[Supertree Village]]s.
