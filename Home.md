@@ -6,10 +6,10 @@ Table of Contents:
 
 1. [[ Hyperdrives and Intergalactic Travel ]]
 
-2. [[ Weapons ]]
-     A.) [[ Blasters ]]
-     B.) Melee Weapons (not Lightsabers)
-     B.) Lightsabers
+2. [[ Weapons ]]    
+     A.) [[ Blasters ]]    
+     B.) [[ Melee Weapons (not Lightsabers) ]]    
+     B.) [[ Lightsabers ]]    
 
 3. Armors
      A.) Rebel
