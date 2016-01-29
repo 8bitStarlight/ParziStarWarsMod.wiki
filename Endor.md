@@ -1,1 +1,0 @@
-Endor is a lush forest moon home to both [[Ewok]]s and [[Endor Base]]s.
