@@ -4,7 +4,7 @@ We try to keep this as updated and as clear as possible, but if you feel like th
 
 Table of Contents:
 
-1. [[ Hyperdrives and Intergalactic Travel ]]
+1. [[Hyperdrives and Intergalactic Travel]]
 
 2. [[ Weapons ]]    
      A.) [[ Blasters ]]    
