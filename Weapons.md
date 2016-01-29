@@ -6,3 +6,4 @@ There are a number of weapons the player can use in the PSWM universe.  You can 
     
 [[ Lightsabers ]]    
     
+[[ Melee Weapons (not Lightsabers) ]]    
