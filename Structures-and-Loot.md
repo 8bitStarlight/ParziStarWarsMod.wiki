@@ -1,6 +1,6 @@
 **Structures and Loot**
 
-Every planet has specific structures and loot associated with it.  See below for a list of everything by planet.  
+Every planet has specific structures and loot associated with it.  All planets have Imperials Credits, which are used to buy items from Merchants.  See below for a list of everything by planet.  
 
 **Stuctures**
 
@@ -35,3 +35,22 @@ Every planet has specific structures and loot associated with it.  See below for
 *Ilum*
 
 *Coming Soon*
+
+**Loot**
+
+*Tatooine*
+
+1. Sandtrooper Armor (All pieces)
+2. E-11
+3. EE-3
+4. Bounty Hunter Armor (All pieces)
+
+*Hoth*
+
+1. Rebel Hoth Armor
+2. Rebel Pilot Armor
+3. Snowtrooper Armor
+4. 2-1B Surgical Droid
+5. Hoth Protocol Droid
+
+*so much more, not done yet and I need more info*
