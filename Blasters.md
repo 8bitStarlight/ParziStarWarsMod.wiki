@@ -26,3 +26,6 @@ There are 20+ blasters in PSWM and they are divided into type and trilogy.  Each
 2. T-21
 3. RT-97C
 
+**Sequel Trilogy**
+
+*We'll update it once we have 100% reliable information, sorry for the wait*
