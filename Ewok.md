@@ -1,1 +1,0 @@
-Ewoks are small "teddy-bear" like creatures native to [[Endor]].
