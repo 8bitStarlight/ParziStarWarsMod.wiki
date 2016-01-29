@@ -7,7 +7,8 @@ Table of Contents:
 1. Hyperdrives and Traveling to other Worlds/Dimensions
 
 2. Weapons
-***Blasters
+***
+Blasters
 Lightsabers
 
 3. Armors
