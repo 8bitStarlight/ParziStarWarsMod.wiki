@@ -1,1 +1,0 @@
-Imperial Credits are the main form of Currency in the Galactic Empire. They are mainly found in [[Loot]] Chests.
