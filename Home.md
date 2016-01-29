@@ -1,6 +1,17 @@
-Welcome to the StarWarsMod wiki!
+Welcome to the Parzi's Star Wars Mod wiki!
 
-Here we explain features, content and additions in great detail. If you'd like to add to it, which we would love if you did, feel free!
+We try to keep this as updated and as clear as possible, but if you feel like this isn't updated or clear please let us know and we will make changes accordingly.  There are differences between the content of the respective Trilogies and all of that information is separated and defined under the overall headings in the table of contents.
 
+Table of Contents:
 
-This information is most likely *outdated*, but [the official wiki's](http://parzivail.com/mods/tswm/guide.html) information is current.
+1. Hyperdrives and Traveling to other Worlds/Dimensions
+
+2. Weapons
+***Blasters
+Lightsabers
+
+3. Armors
+
+4. Ships
+
+5. 
