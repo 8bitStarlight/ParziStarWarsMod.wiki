@@ -2,7 +2,7 @@
 
 Every planet has specific structures and loot associated with it.  See below for a list of everything by planet.  
 
-**Stuctures***
+**Stuctures**
 
 *Tatooine*:
 
