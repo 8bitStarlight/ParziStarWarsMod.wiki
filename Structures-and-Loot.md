@@ -34,4 +34,4 @@ Every planet has specific structures and loot associated with it.  See below for
 
 *Ilum*
 
-*1. Ancient Jedi Temple Coming Soon*
+*Coming Soon*
