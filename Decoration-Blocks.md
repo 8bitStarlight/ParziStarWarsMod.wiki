@@ -1,3 +1,0 @@
-Decoration Blocks
-
-*Coming Soon*
