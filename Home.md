@@ -12,23 +12,23 @@ Table of Contents:
      B.) [[ Lightsabers ]]    
 
 3. [[ Armors ]]    
-     A.) [[ Rebel ]]    
-     B.) [[ Imperial ]]    
+     A.) [[ Rebel Armors]]    
+     B.) [[ Imperial Armors]]    
      C.) [[ Jedi Robes ]]    
 
 4. [[ Mobs ]]    
 
 5. [[ Vehicles ]]    
-     A.) [[ Flying ]]    
-     B.) [[ Ground ]]    
+     A.) [[ Flying Vehicles]]    
+     B.) [[ Ground Vehicles]]    
 
 6. [[ Decoration Blocks ]]    
-     A.) [[ Rebel ]]    
-     B.) [[ Imperial ]]    
-     C.) [[ Misc ]]    
+     A.) [[ Rebel Blocks]]    
+     B.) [[ Imperial Blocks]]    
+     C.) [[ Misc Blocks]]    
 
 7. [[ Foods ]]    
 
 8. [[ NPC Interaction ]]    
      A.) [[ Merchants ]]    
-     B.) [[ Questing ]]    
+     B.) [[ NPC Questing ]]    
