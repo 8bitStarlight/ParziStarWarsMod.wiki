@@ -1,1 +1,0 @@
-Tatooine Homesteads are igloo-shaped homes that populate the desert planet [[Tatooine]]. Inside, they contain [[Loot]] Chests containing the belongings of it's owner.
