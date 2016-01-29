@@ -22,7 +22,7 @@ Table of Contents:
      A.) [[ Flying Vehicles]]    
      B.) [[ Ground Vehicles]]    
 
-6. [[ Decoration Blocks ]]    
+6. [[ Decoration/Special Blocks ]]    
      A.) [[ Rebel Blocks]]    
      B.) [[ Imperial Blocks]]    
      C.) [[ Misc Blocks]]    
