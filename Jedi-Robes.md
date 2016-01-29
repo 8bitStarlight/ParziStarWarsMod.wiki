@@ -1,3 +1,3 @@
 Jedi Robes
 
-*Coming Soon*
+*Coming soon*
