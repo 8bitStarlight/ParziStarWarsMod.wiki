@@ -16,4 +16,4 @@ There are an ever-expanding number of planets for the player to discover and exp
     
 **Dagobah**: A mostly uninhabited Outer Rim swamp planet covered in thick fog.
 
-**Ilum**: An ancient ice planet home to a Jedi Temple.  Jedi take pilgrimages here to find the Kyber Crystals that call out to them and allow them to make their elegant Lightsabers.
+**Ilum**: An ancient ice planet home to a Jedi Temple.  Jedi take pilgrimages here to find the Kyber Crystals that call out to them and allow them to make their elegant Lightsabers. *temple and new lightsaber crystal system not in-game yet*
