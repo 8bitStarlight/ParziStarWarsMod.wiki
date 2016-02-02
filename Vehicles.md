@@ -1,3 +1,3 @@
 **Vehicles**
 
-There are 2 main types of vehicles for the playet to use whil exploring the galaxy.  [[ Ground Vehicles ]] are typically speeders, and allow you to get across land masses (and water) very quickly.  For more info clcik the page link above.  [[ Flying Vehicles ]] are fully flyable ships complete with 1st person cockpits, lasers, sounds, and sometimes some cool special features.  For more info see the ablove page link.
+There are 2 main types of vehicles for the player to use while exploring the galaxy.  [[ Ground Vehicles ]] are typically speeders, and allow you to get across land masses (and water) very quickly.  For more info click the page link above.  [[ Flying Vehicles ]] are fully flyable ships complete with 1st person cockpits, lasers, sounds, and sometimes some cool special features.  For more info see the above page link.
