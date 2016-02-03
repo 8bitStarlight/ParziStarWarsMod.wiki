@@ -1,5 +1,7 @@
 **Structures and Loot**
 
+*dev note: need structure pictures and table of loot by planet*
+
 Every planet has specific structures and loot associated with it.  All planets have Imperials Credits, which are used to buy items from Merchants.  See below for a list of everything by planet.  
 
 **Stuctures**
