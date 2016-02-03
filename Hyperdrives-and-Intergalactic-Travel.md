@@ -1,5 +1,7 @@
 Hyperdrives and Intergalactic Travel
 
+*dev note- need recipe pictures*
+
 *A good portion of this information will change with the 1.3.0 release*
 
 Hyperdrives are the mechanism by which you travel to other planets.  Each planet has its own unique Hyperdrive which must be bought from Merchants in Mos Eisley on Tatooine.  Currently, the Dagobah and Ilum Hyperdrives are Creative Inventory only, but they will be fully featured and utilized in 1.3.0  
