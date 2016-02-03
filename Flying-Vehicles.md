@@ -6,7 +6,7 @@ Flying vehicles let you do exactly that, fly.  Press forward to go and backwards
 
 The current list of vehicles:
 
-1. T-65 X-Wing Starfighter
+1. T-65 X-Wing Starfighter (press the default keybind "*i don't remember*" to open the s-foils)
 
 2. RZ-1 A-Wing Interceptor (fastest current ship, all others are slower and equal)
 
