@@ -1,3 +1,19 @@
-Mobs
+**Mobs**
 
-*Coming Soon*
+*dev note: need pictures of each mob*
+
+There are a wide variety of mobs from the Star wars universe for you to interact with.  See the list below for info about which mobs are on which planets, as well as their behavior and health.
+
+**Tatooine**
+
+1. [[ Merchants ]]: click the link for more detailed info.    
+2. Bantha: Ridable, milkable, and lovable. Large, brown, and hairy, the Bantha roams free on the desert plains of Tatooine and is extremely docile. They drop Bantha Chops and Bantha Horns.
+3. Dewback: A giant green lizard that is also ridable. Also extremely docile, but with no drops.    
+4. Jawas: Small cloaked bipeds that will keepo away as long as they aren't attacked first. They drop Droid Callers and Hilt Metal Coumpound.    
+5. Gamorrean Guards: Hulking space pig men who are very strong and, if attacked first, will utterly destroy you. They drop the Gamorrean Ax.
+6. Tusken Raiders: Mean native Tatooine bipeds with bad attitudes. They will hunt you down in packs and can be heard coming for miles. They carry, use, and drop 2 very formidable weapons, being the Gaffi Stick and the Tusken Cycler. Be very wary of the Tusken Raider.    
+7. Sandtroopers: Agents of the Empire sent to Tatooine to search for some missing droids. They carry guns and will attack if they are attacked.  They drop all pieces of their armor as well as the E-11 Blaster Rifle and all 3 Heavy Blaster Rifles.
+
+**Hoth**
+
+1. Tauntaun: Smelly and oily
