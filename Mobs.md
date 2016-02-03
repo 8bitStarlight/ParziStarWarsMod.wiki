@@ -16,4 +16,6 @@ There are a wide variety of mobs from the Star wars universe for you to interact
 
 **Hoth**
 
-1. Tauntaun: Smelly and oily
+1. Tauntaun: A large, smelly, and oily beast that you can ride.  Very docile with no drops.    
+2. Wampa: An aggressive cave beast that stalks and hunts in the ice caves.  Be very careful as they are extremely strong and will destroy you very quickly.  They will attack on sight and have no drops.    
+3. Imperial Probe Droids: **************
