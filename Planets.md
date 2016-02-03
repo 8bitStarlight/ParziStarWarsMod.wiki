@@ -1,4 +1,6 @@
 **Planets**    
+
+*dev note: need planet pictures*
     
 There are an ever-expanding number of planets for the player to discover and explore.  For information about the Mobs inhabiting each planet please visit the [[ Mobs ]] page.  For information about the structures and loot on each planet please visit the [[ Structures and Loot ]] page.  The current planet list is as follows:    
     
