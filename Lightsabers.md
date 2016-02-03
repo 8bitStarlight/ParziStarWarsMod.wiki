@@ -6,5 +6,5 @@ Lightsabers, which are traditonally the formal weapons of Jedi Knights, can be c
 
 *A few notes:*
 
-*1. Hilt Metal Compound is dropped by Jawas and is used to make Hilt Metal Ingots*
+*1. Hilt Metal Compound is dropped by Jawas and is used to make Hilt Metal Ingots*    
 *2. Kyber Crystals currently spawn randomly as very rare loot in the Temples on Yavin 4.*
