@@ -4,7 +4,7 @@ Lightsabers
 
 Lightsabers, which are traditonally the formal weapons of Jedi Knights, can be crafted and used in-game.  The crafting recipes and explanations are below.
 
-*A few notes:
+*A few notes:*
 
-1. Hilt Metal Compound is dropped by Jawas and is used to make Hilt Metal Ingots
-2. Kyber Crystals currently spawn randomly as very rare loot in the Temples on Yavin 4.*
+*1. Hilt Metal Compound is dropped by Jawas and is used to make Hilt Metal Ingots*
+*2. Kyber Crystals currently spawn randomly as very rare loot in the Temples on Yavin 4.*
