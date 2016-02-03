@@ -1,6 +1,6 @@
 Hyperdrives and Intergalactic Travel
 
-*dev note- need recipe pictures*
+*dev note: need recipe pictures*
 
 *A good portion of this information will change with the 1.3.0 release*
 
