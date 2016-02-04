@@ -18,4 +18,24 @@ There are a wide variety of mobs from the Star wars universe for you to interact
 
 1. Tauntaun: A large, smelly, and oily beast that you can ride.  Very docile with no drops.    
 2. Wampa: An aggressive cave beast that stalks and hunts in the ice caves.  Be very careful as they are extremely strong and will destroy you very quickly.  They will attack on sight and have no drops.    
-3. Imperial Probe Droids: **************
+3. Imperial Probe Droids: Spies sent by the Empire to search the planet for any traces of the Rebellion. They are aggressive and will attack on sight. If you can manage to kill one, it does drop its item just like all the other droids, and you can tame them with a Droid Hacker.
+
+**Endor**
+
+1. Ewok: Small furry little space bears that are gentle and drop Ewok Spears and Leaf Blocks.
+
+**Kashyyyk**
+
+1. Wookiee: Giant lumbering hairy bipeds who are great warriors. They will attack if attacked and they drop Bowcasters.
+
+**Yavin 4**
+
+1. *coming soon*
+
+**Dagobah**
+
+1. *coming soon*
+
+**Ilum**
+
+1. *coming soon*
