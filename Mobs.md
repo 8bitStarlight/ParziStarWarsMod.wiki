@@ -1,6 +1,6 @@
 **Mobs**
 
-*dev note: need pictures of each mob*
+*dev note: need pictures of each mob, notes about Ewok behavior, and how to get Droid Callers and Hackers*
 
 There are a wide variety of mobs from the Star wars universe for you to interact with.  See the list below for info about which mobs are on which planets, as well as their behavior and health.
 
@@ -39,3 +39,15 @@ There are a wide variety of mobs from the Star wars universe for you to interact
 **Ilum**
 
 1. *coming soon*
+
+****************************************************************************************************************
+
+**Droids**
+
+*All Droids, if killed, drop their item which you can use to immediately spawn them again.*
+
+*Droid Callers/Droid Hackers: Right click on the Droid until they are tamed, at which point right clicking will toggle the Droid between staying and following. See the list below for info on which droids are tamed with the Droid Caller vs the Droid Hacker.*
+
+1. Astromech (Non-Imperial): A lovable and quirky variety of droid that rolls around on 3 "feet". Tame them with a Droid Caller.    
+2. Protocol (Standard and Hoth): A humanoid biped Droid who for some reason is British. Tame them with a Droid Caller.    
+3. ****************
