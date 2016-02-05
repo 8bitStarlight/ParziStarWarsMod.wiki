@@ -1,4 +1,4 @@
-Melee Weapons (not Lightsabers)
+**Melee Weapons (not Lightsabers)**
 
 There are a few non-Blaster and non-Lightsaber weapons available to use in the PSWM universe.  See below for a list of these weapons.
 
