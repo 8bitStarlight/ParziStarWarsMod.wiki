@@ -1,4 +1,4 @@
-Hyperdrives and Intergalactic Travel
+**Hyperdrives and Intergalactic Travel**
 
 *dev note: need recipe pictures*
 
