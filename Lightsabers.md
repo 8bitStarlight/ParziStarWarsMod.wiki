@@ -1,4 +1,4 @@
-Lightsabers
+**Lightsabers**
 
 *dev note: need recipe pictures*
 
