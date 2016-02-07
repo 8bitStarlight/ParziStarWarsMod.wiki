@@ -27,7 +27,7 @@ NPC Merchants have a rotating stock. Not every single Merchant of the same type 
     * Acid Beets
     
 4. Corellian
-    * All Current Hyperdrives *Excludes Dagobah and Ilum which are Creative only for now*
+    * All Current Hyperdrives (*Excludes Dagobah and Ilum which are Creative only for now*)
     
 5. Ship Dealer    
     * T-65 X-Wing Starfighter
