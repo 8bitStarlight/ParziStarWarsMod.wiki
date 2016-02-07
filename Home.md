@@ -4,7 +4,7 @@ Welcome to the Parzi's Star Wars Mod wiki!
 
 We try to keep this as updated and as clear as possible, but if you feel like this isn't updated or clear please let us know and we will make changes accordingly.  There are differences between the content of the respective Trilogies and all of that information is separated and defined under the overall headings in the table of contents.      
         
-*For the sake of organization within the Original Trilogy Content, anything from the movies that doesn't necessarily have a 100% full affiliation with the Rebel Alliance, but does oppose the Empire or relate to Jedi in any way, is probably located somewhere under the appropriate Rebel topics.  Also, holotables have no allegiance to either main warring party and are thus classified under just the main Decoration/Special Blocks page. (Holotables are not public yet)*
+*For the sake of organization within the Original Trilogy Content, anything from the movies that doesn't necessarily have a 100% full affiliation with the Rebel Alliance, but does oppose the Empire or relate to Jedi in any way, is probably located somewhere under the appropriate Rebel topics.  Also, holotables, although used for waging intergalactic war, have no allegiance to either main warring party and are thus classified under the Misc Blocks page. (Holotables are not public yet)*
 
 Table of Contents:
 
