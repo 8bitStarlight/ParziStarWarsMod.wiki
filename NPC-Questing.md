@@ -1,3 +1,3 @@
-NPC Questing
+**NPC Questing**
 
 *Coming Soon*
