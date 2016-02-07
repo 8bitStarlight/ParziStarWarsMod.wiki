@@ -1,3 +1,3 @@
-Rebel Blocks
+**Rebel Blocks**
 
 *Coming Soon*
