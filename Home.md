@@ -1,4 +1,4 @@
-**This wiki is not complete, any and all information could be inaccurate or non-existent**
+**This wiki is not complete and in a constant state of updating, any and all information could be inaccurate or non-existent until further notice. This message will be removed when we feel we have covered and explained all aspects of PSWM. Sequel Trilogy content is also not expalined yet, we are waiting until we have more extensive and reliable information before covering it.**
 
 Welcome to the Parzi's Star Wars Mod wiki!
 
