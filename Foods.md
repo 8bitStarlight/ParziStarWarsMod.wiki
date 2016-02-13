@@ -15,3 +15,5 @@ There are a number of foods and unique cuisine that can be found throughout the 
 6. Bantha Platter: The most deluxe dish you can buy in the entire galaxy. It's hearty and extremely delicious.
 
 7. Canron: A jellied space dish.
+
+8. Chasuka: A leafy space green (not as gross as Kale though).
