@@ -7,5 +7,3 @@ There are a number of special and custom block types across the universe for the
 [[ Imperial Blocks ]]    
 
 [[ Misc Blocks ]]
-
-![The Blocks](https://drive.google.com/open?id=0B8ogulTfRL7mYzlEX0lDMlo3c1E)
