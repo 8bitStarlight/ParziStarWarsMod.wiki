@@ -8,15 +8,15 @@ There are many Merchants that you can buy things from in Mos Eisley.  Each type 
 
 General Merchant: Saddles, Astromech Droids, Protocol Droids, X-34 Landspeeders, Moisture Vaporators, etc.
 
-Weapons Dealer: A280, DH-17, DL-18, Defender Sporting Blaster, Gaffi Stick, etc.
+**Weapons Dealer:** A280, DH-17, DL-18, Defender Sporting Blaster, Gaffi Stick, etc.
 
-Ship Dealer: All ships *this merchant will be very different in 1.3*
+**Ship Dealer:** All ships *this merchant will be very different in 1.3*
 
-Corellian: All Hyperdrives *excluding Dagobah and Ilum for now*
+**Corellian:** All Hyperdrives *excluding Dagobah and Ilum for now*
 
-Bartender: All foods and drinks
+**Bartender:** All foods and drinks
 
-Bith: Cantina Band Music Disk
+**Bith:** Cantina Band Music Disk
 
 Pictures:
 
