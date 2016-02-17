@@ -10,6 +10,6 @@ Pictures:
 
 [[Rebel Pilot](https://drive.google.com/open?id=0B8ogulTfRL7mX1hLX2FERGpmT2c)]
 
-[[Rebel Hoth](https://drive.google.com/open?id=0B8ogulTfRL7mRVRWcmwtQ2xLdTQ]
+[[Rebel Hoth](https://drive.google.com/open?id=0B8ogulTfRL7mRVRWcmwtQ2xLdTQ)]
 
-[[Rebel Endor](https://drive.google.com/open?id=0B8ogulTfRL7mSkswTU1sUTQxVFk]
+[[Rebel Endor](https://drive.google.com/open?id=0B8ogulTfRL7mSkswTU1sUTQxVFk)]
