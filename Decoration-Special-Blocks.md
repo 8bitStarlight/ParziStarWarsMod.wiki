@@ -8,4 +8,4 @@ There are a number of special and custom block types across the universe for the
 
 [[ Misc Blocks ]]
 
-[[All of our Blocks](https://drive.google.com/open?id=0B8ogulTfRL7mYzlEX0lDMlo3c1E)]
+[[Pic of all the Blocks](https://drive.google.com/open?id=0B8ogulTfRL7mYzlEX0lDMlo3c1E)]
