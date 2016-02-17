@@ -27,3 +27,7 @@ You are a Jedi until level 35, at which point you can choose to turn to the Dark
 2. Drain Knowledge
 3. Lightning
 4. Destruction
+
+Pictures:
+
+[[Jedi Robes](https://drive.google.com/open?id=0B8ogulTfRL7mUnN0YWdVNTluSTA)]
