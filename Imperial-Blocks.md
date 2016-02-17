@@ -8,4 +8,10 @@ There are a large number of Imperial themed blocks available for you to use to b
 
 Pictures:
 
-[[Base Door](https://drive.google.com/open?id=0B8ogulTfRL7mVjR5U2o1clBYdXc)]
+[[Base Door Closed](https://drive.google.com/open?id=0B8ogulTfRL7mVjR5U2o1clBYdXc)]
+
+[[Base Door Open](https://drive.google.com/open?id=0B8ogulTfRL7mYXVIeEZnNVhMdmM)]
+
+[[Field Emitter Filling Doorway](https://drive.google.com/open?id=0B8ogulTfRL7mTWF1WDRxSUU1S3M)]
+
+[[Field Emitter Single](https://drive.google.com/open?id=0B8ogulTfRL7mZzdPaDJGaU1PbU0)]
