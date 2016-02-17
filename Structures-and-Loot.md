@@ -56,3 +56,13 @@ Every planet has specific structures and loot associated with it.  All planets h
 5. Hoth Protocol Droid
 
 *so much more, not done yet and I need more info*
+
+Pictures:
+
+[[Tatooine Small Homestead](https://drive.google.com/open?id=0B8ogulTfRL7mNy1ZYWxhV2RFcFk)]
+
+[[Tatooine Large Homestead](https://drive.google.com/open?id=0B8ogulTfRL7mNjB0cGNiQ0daQlU)]
+
+[[Hoth Generator Base](https://drive.google.com/open?id=0B8ogulTfRL7mNVEwTVQ1MnYxb3M)]
+
+[[Yavin 4 Ancient Temple](https://drive.google.com/open?id=0B8ogulTfRL7meDhHWVgzZEUyVWc)]
