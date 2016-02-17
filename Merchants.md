@@ -8,7 +8,7 @@ There are many Merchants that you can buy things from in Mos Eisley.  Each type 
 
 **General Merchant:** Saddles, Astromech Droids, Protocol Droids, X-34 Landspeeders, Moisture Vaporators, etc.
 
-**Weapons Dealer:** A280, DH-17, DL-18, Defender Sporting Blaster, Gaffi Stick, etc.
+**Weapons Dealer:** A280, DL-44, DH-17, DL-18, Defender Sporting Blaster, Gaffi Stick, etc.
 
 **Ship Dealer:** All ships *this merchant will be very different in 1.3*
 
