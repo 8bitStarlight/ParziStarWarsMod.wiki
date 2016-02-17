@@ -1,7 +1,5 @@
 **Hyperdrives and Intergalactic Travel**
 
-*dev note: need recipe pictures*
-
 *A good portion of this information will change with the 1.3.0 release*
 
 Hyperdrives are the mechanism by which you travel to other planets.  Each planet has its own unique Hyperdrive which must be bought from Merchants in Mos Eisley on Tatooine.  Currently, the Dagobah and Ilum Hyperdrives are Creative Inventory only, but they will be fully featured and utilized in 1.3.0  
@@ -19,6 +17,7 @@ Crafting Recipe Pictures:
 [[Containment Field](https://drive.google.com/open?id=0B8ogulTfRL7mTVNEb0lOMUQxOVE)]
 
 [[Titanium-Chromium Ingots](https://drive.google.com/open?id=0B8ogulTfRL7meTBGTHozZ0paODg)]
+*note that this recipe uses titanium-chromium dust, which is crafted with 1 titanium and 1 chromium dust*
 
 [[Titanium-Chromium Block](https://drive.google.com/open?id=0B8ogulTfRL7mU3ptRENza2ZDUHM)]
 
