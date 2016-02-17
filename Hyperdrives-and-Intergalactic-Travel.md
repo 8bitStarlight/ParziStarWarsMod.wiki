@@ -16,7 +16,7 @@ Crafting Recipe Pictures:
 
 [[Containment Field](https://drive.google.com/open?id=0B8ogulTfRL7mTVNEb0lOMUQxOVE)]
 
-[[Titanium-Chromium Ingots](https://drive.google.com/open?id=0B8ogulTfRL7meTBGTHozZ0paODg)]
+[[Titanium-Chromium Ingots](https://drive.google.com/open?id=0B8ogulTfRL7meTBGTHozZ0paODg)]    
 *note that this recipe uses titanium-chromium dust, which is crafted with 1 titanium and 1 chromium dust*
 
 [[Titanium-Chromium Block](https://drive.google.com/open?id=0B8ogulTfRL7mU3ptRENza2ZDUHM)]
