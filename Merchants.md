@@ -6,7 +6,7 @@
 
 There are many Merchants that you can buy things from in Mos Eisley.  Each type of Merchant has his own unique skin and items for sale.  You must use Imperial credits which can be found throughout the universe in loot chests.  See below for a list of what each Merchant sells, pictures of them, and the recipes for the credit tiers.
 
-General Merchant: Saddles, Astromech Droids, Protocol Droids, X-34 Landspeeders, Moisture Vaporators, etc.
+**General Merchant:** Saddles, Astromech Droids, Protocol Droids, X-34 Landspeeders, Moisture Vaporators, etc.
 
 **Weapons Dealer:** A280, DH-17, DL-18, Defender Sporting Blaster, Gaffi Stick, etc.
 
