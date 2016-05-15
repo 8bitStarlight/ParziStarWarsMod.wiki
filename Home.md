@@ -39,4 +39,6 @@ Table of Contents:
 
 10. [[ NPC Interaction ]]    
      A.) [[ Merchants ]]    
-     B.) [[ NPC Questing ]]    
+     B.) [[ NPC Questing ]]   
+
+11. [[ Force Powers ]] 
