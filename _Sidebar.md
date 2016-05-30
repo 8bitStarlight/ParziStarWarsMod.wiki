@@ -1,6 +1,6 @@
 ****
 
-Feel free to use PSWM in a Modpack, a Youtube video, or anything else **with proper credit.**
+Feel free to use PSWM in a Modpack, a Youtube video, or anything similar **with proper credit.**
 
 **Proper credit means a mention of Parzi's Star Wars Mod, and a link to our Minecraft Forum page or our website.**
 
