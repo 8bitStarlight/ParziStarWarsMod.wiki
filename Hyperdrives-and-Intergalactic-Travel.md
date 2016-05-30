@@ -1,4 +1,4 @@
-**Hyperdrives and Intergalactic Travel**
+#Hyperdrives and Intergalactic Travel#
 
 *A good portion of this information will change with the 1.3.0 release*
 
