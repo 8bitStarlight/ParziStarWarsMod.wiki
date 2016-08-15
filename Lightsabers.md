@@ -108,7 +108,7 @@ Once you have the required materials, you use the Lightsaber Forge in the Ilum J
 
 **Required Ingredients by Lightsaber Type:**
 
-1. **Single Blade (11 hilts)**
+1. **Single Blade (18 hilts)**
 
     1. 1 Magnetic Stabilizing Ring
     2. 1 Energy Modulation Circuit
@@ -118,7 +118,7 @@ Once you have the required materials, you use the Lightsaber Forge in the Ilum J
     6. 1 Diatium Power Cell
     7. 1 Energy Gate
     8. 1 Power Vortex Ring
-    9. Inert Power Insulator
+    9. 1 Inert Power Insulator
     10. 4 Hilt Metal Alloys
 
 2. **Single Blade Blaster (1 hilt)**
@@ -160,7 +160,20 @@ Once you have the required materials, you use the Lightsaber Forge in the Ilum J
     9. 1 Inert Power Insulator
     10. 8 Hilt Metal Alloys
 
-5. **Double Blade (3 hilts)**
+5. **Pike (1 hilt)**
+
+    1. 1 Magnetic Stabilizing Ring
+    2. 1 Energy Modulation Circuit
+    3. 1 Cycling Field Energizer
+    4. 1 Kyber Crystal
+    5. 1 Focusing Crystal
+    6. 1 Diatium Power Cell
+    7. 1 Energy Gate
+    8. 1 Power Vortex Ring
+    9. 1 Inert Power Insulator
+    10. 10 Hilt Metal Alloys
+
+6. **Double Blade (3 hilts)**
 
     1. 2 Magnetic Stabilizing Rings
     2. 1 Energy Modulation Circuit
