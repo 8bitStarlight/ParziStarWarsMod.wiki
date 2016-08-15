@@ -2,7 +2,7 @@
 
 **Welcome to the Parzi's Star Wars Mod wiki!**
 
-**(Fully updated for 1.3.0)**
+**(Mostly fully updated for 1.3.0)**
 
 We try to keep this as updated and as clear as possible, but if you feel like this isn't updated or clear please let us know and we will make changes accordingly.  All information is separated and defined under the overall headings in the table of contents.      
 
