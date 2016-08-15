@@ -1,24 +1,29 @@
 #Hyperdrives and Intergalactic Travel#
 
-*A good portion of this information will change with the 1.3.0 release*
+****
 
-Hyperdrives are the mechanism by which you travel to other planets.  Each planet has its own unique Hyperdrive which must be bought from Merchants in Mos Eisley on Tatooine.  Currently, the Dagobah and Ilum Hyperdrives are Creative Inventory only, but they will be fully featured and utilized in 1.3.0  
+*The Tatooine Hyperdrive is the only Hyperdrive with a crafting recipe.  It is used to get you to Tatooine, where you will then need to buy Hyperdrives in order to change planets.  It is used by pressing Shift+use.*
 
-There is only 1 craftable Hyperdrive and therefore 1 planet you must travel to first when starting your journey away from Earth.  Tatooine is the only planet that the player is required to go to and the recipe for the Tatooine Hyperdrive can be seen below.
+*Some planets are exclusive to certain Questlines and cannot be traveled to without progressing through them appropriately.*
 
-**To use a Hyperdrive press sneak and right-click.**
+*You must have a Quest Log in order to change dimensions.*
 
-Crafting Recipe Pictures:
+**BE ADVISED: When switching dimensions in a ship, the ship will not immediately show up, you have to travel ~50ish blocks away and let the chunk unload and then come back in order for it to show up.  THIS IS NOT SOMETHING WE CAN FIX AT THE MOMENT, AND IT IS SOMETHING YOU WILL HAVE TO LIVE WITH.  THE MINECRAFT CODE REGARDING LOADING AND UNLOADING OF CHUNKS IS RIGID AND STUPID AND DOESN'T WANT TO COMPLY.**
 
-[[Tatooine Hyperdrive](https://drive.google.com/open?id=0B8ogulTfRL7mUGF2TC05R2VHR1k)]
+****
 
-[[Plasma Emitter](https://drive.google.com/open?id=0B8ogulTfRL7mcXBYdXpqTzJIazQ)]
+In order to travel to other [[ Planets ]], you will need a Hyperdrive for the respective planet and a ship.  Hyperdrives can be procured in 2 different ways:  Some Hyperdrives are given to you as part of a Questline, while all other non-quest based Hyperdrives can be bought from the Corellian Merchant in Mos Eisley.
 
-[[Containment Field](https://drive.google.com/open?id=0B8ogulTfRL7mTVNEb0lOMUQxOVE)]
+There is a Galactic Map block, but it can not be used to change dimensions.  It does however show the same GUI as the ships do when shift-right-clicked.
 
-[[Titanium-Chromium Ingots](https://drive.google.com/open?id=0B8ogulTfRL7meTBGTHozZ0paODg)]    
-*note that this recipe uses titanium-chromium dust, which is crafted with 1 titanium and 1 chromium dust*
+****
 
-[[Titanium-Chromium Block](https://drive.google.com/open?id=0B8ogulTfRL7mU3ptRENza2ZDUHM)]
+**The Hyperdrive GUI**
 
-[[Hyperdrive Motivator](https://drive.google.com/open?id=0B8ogulTfRL7mcUdZUER4R2MwWU0)]
+To access the Hyperdrive GUI, simply shift-right-click on a ship  (you can plot a course when not in the ship, however you must re-open the GUI once in the ship with the default changeable keybind "U" in order to make the jump to hyperspace and change dimensions.  Once inside you will see The Galactic Map.  This map is a fairly accurate recreation of the actual Star Wars universe including correct planet coordinate positions, sector differentiations, and the 5 major trade-routes.  Don't be alarmed by the small ships flying around in the GUI, as they are simply traveling along the aforementioned trade-routes.  **The map also includes the planets that we plan on adding in future updates, but they are not accessible currently and for the sake of spoilers the names of the planets are not included in the GUI.**
+
+In order to see what planet your cursor is on, simply check the top left corner for a small blurb containing the name of the planet and it's affiliation.  Once you see a planet you would like to travel to and have clicked on it to enlarge it (and you have the Hyperdrive for that planet in your inventory), simply click the "Program NavCom" button.  This will plot a course to the planet.  Once you're ready to travel to your selected planet press the "Jump to Lightspeed" button.  This will take you through the Lightspeed animation and take you to your selected planet.
+
+When you are in the enlarged single planet screen, you can read a wealth of information about your selected planet.  A brief outline of the planet, the terrain, and inhabiting species are just a few of the informative categories that are included for the player to read.  You can also see if that planet has an affiliation. *(If it does have an affiliation, you will see ships from that faction circling the planet.  This is just an easy way to see the planetary affiliation quickly)*
+
+****

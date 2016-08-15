@@ -1,21 +1,35 @@
-**Planets**    
+#Planets#
 
-*dev note: need planet pictures*
-    
-There are an ever-expanding number of planets for the player to discover and explore.  For information about the Mobs inhabiting each planet please visit the [[ Mobs ]] page.  For information about the structures and loot on each planet please visit the [[ Structures and Loot ]] page.  The current planet list is as follows:    
-    
-**Earth**: The Overworld    
-    
-**Tatooine**: A hot desert outer rim planet devoid of water.  The only way to get water is from Moisture Vaporators and the player spawns directly into the city of Mos Eisley.  Mos Eisley is complete with multiple types of Merchants selling everything from Saddles to Landspeeders.   
-   
-**Hoth**: A barren ice planet with 1 sun and 3 moons.   
+****
 
-**Yavin 4**: A forest moon orbiting the gas giant Yavin that the Rebels used as a main base.
+*All information presented on this page can also be found in-game in the GUI of the Hyperdrive Block.*
 
-**Endor**: A forest moon orbiting the planet Endor and the homeworld of the Ewoks.    
-    
-**Kashyyyk**: A dense forest planet and the Wookiee homeworld.    
-    
-**Dagobah**: A mostly uninhabited Outer Rim swamp planet covered in thick fog.
+*For information about [[ Ores ]] and [[ Mobs ]], please see the respective pages.*
 
-**Ilum**: An ancient ice planet home to a Jedi Temple.  Jedi take pilgrimages here to find the Kyber Crystals that call out to them and allow them to make their elegant Lightsabers. *Temple and new lightsaber crystal system not in-game yet*
+****
+
+Planets are one of the biggest parts of Parzi's Star Wars Mod and every Planet includes it's own unique [[ Structures and Loot ]].  The list of Planets is ever expanding, but below you can find a list of Planets and information about each of the current ones.
+
+****
+
+**Planet Information**
+
+1. **Earth:** The birthplace of the Human Race and the original center of all galactic trade. Not much is known about this planet, and its place in Galactic history is still disputed.
+
+1. **Tatooine:** A sparsely inhabited desert planet located in the galaxy's Outer Rim Territories. Part of a binary star system, the planet is oppressed by a scorching sun, resulting in a lack of necessary surface water.
+
+1. **Yavin 4:** One of three habitable moons orbiting the gas giant Yavin. It is mainly covered in jungle and rainforest, and despite being remote and unheard of, it plays an important role in galactic events. **Serves as the main headquarters of the Rebel Alliance.**
+
+1. **Endor:** Also known as the Forest Moon of Endor and the Sanctuary Moon, is a small forested moon orbiting the gas giant planet of Endor and is the farthest moon away from it. **Home to the Headquarters of the Galactic Empire.**
+
+1. **Hoth:** The sixth planet of the remote Hoth system. A desolate world covered with ice and snow, located in the Anoat sector, a rarely-traveled portion of the Outer Rim Territories. **Home to a large Rebel base.**
+
+1. **Ilum:** An arctic planet located in the Unknown Regions. It was used by the Jedi Order for the Gathering, a rite of passage in which Jedi younglings must find and harvest kyber crystals for their lightsabers.
+
+1. **Dagobah:** A planet in the Dagobah system, and one of the purest places in the galaxy within the Force. A remote world of swamps and forests, it serves as a refuge for the Jedi Grand Master during his exile since the destruction of the Jedi Order.
+
+1. **Kashyyyk:** A temperate jungle planet orbiting around a single star located in the Mytaranor sector of the Mid Rim, and has a complement of three moons. It was a member of the Galactic Republic and after the Clone Wars endured enslavement under the Galactic Empire.
+
+1. **Wild Space:** An unknown region of space littered with asteroids and without affiliation.  Pilots of the different factions often come here to train and familiarize themselves with deep space flight.  Quartermasters from each Faction are present on Ba-Sing Station in order to support the pilots.
+
+****

@@ -1,9 +1,13 @@
-**Weapons**    
-    
-There are a number of weapons the player can use in the PSWM universe.  You can shoot blasters at your enemies, engage in elegant Lightsaber combat, and even take up a spear with the Ewoks to drive away Scout Troopers.  Information about each respective weapon type can be found on the following pages.    
-    
-[[ Blasters ]]    
-    
-[[ Lightsabers ]]    
-    
-[[ Melee Weapons (not Lightsabers) ]]    
+#Weapons#
+
+****
+
+*This page is an overview for all of the weapons.  If you would like more information about one specific type please visit the page links below.*
+
+*Sequel weapons are not covered here and will not be until the associated guns are 3D and the Sequel Trilogy has a place in the mod besides just the Creative Inventory.*
+
+****
+
+From [[ Blasters ]] to [[ Melee Weapons ]] to the all-powerful [[ Lightsabers ]], the weapons of Star Wars are an integral part of the universe.  We've tried to include a wide variety of weapons for the player to use in PSWM.
+
+****

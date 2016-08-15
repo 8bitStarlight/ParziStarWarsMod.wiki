@@ -1,6 +1,6 @@
 ****
 
-Feel free to use PSWM in a Modpack, a Youtube video, or anything similar **with proper credit.**
+Feel free to use PSWM in a Modpack, a Youtube video, or anything else **with proper credit.**
 
 **Proper credit means a mention of Parzi's Star Wars Mod, and a link to our Minecraft Forum page or our website.**
 
@@ -14,7 +14,7 @@ Parzi's Star Wars Mod
 
 Code and assets Copyleft 2015-2016 Colby Newman and Weston Miller
 
-Star Wars references and soundtrack Copyright (C) Lucasfilm LTD.
+Star Wars references and information Copyright (C) Lucasfilm LTD.
 
 ****
 

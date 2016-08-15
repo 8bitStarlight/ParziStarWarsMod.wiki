@@ -1,44 +1,55 @@
-**This wiki is not complete and is in a constant state of updating, any and all information could be inaccurate or non-existent until further notice. Many pages have Dev Notes in italics at the top for us to remember and take care of what needs updating so don't mind the clutter at the moment. This message will be removed when we feel we have covered and explained all aspects of PSWM. Sequel Trilogy content is also not explained yet, we are waiting until we have more extensive and reliable information before covering it.**
+**Sequel Trilogy content is not explained yet, we are waiting until we have more extensive and reliable information before covering it.  We also do not feel we have enough Sequel Trilogy content currently in the mod to merit explanation.**
 
-Welcome to the Parzi's Star Wars Mod wiki!
+**Welcome to the Parzi's Star Wars Mod wiki!**
 
-We try to keep this as updated and as clear as possible, but if you feel like this isn't updated or clear please let us know and we will make changes accordingly.  There are differences between the content of the respective Trilogies and all of that information is separated and defined under the overall headings in the table of contents.      
-        
-*For the sake of organization within the Original Trilogy Content, anything from the movies that doesn't necessarily have a 100% full affiliation with the Rebel Alliance, but does oppose the Empire or relate to Jedi in any way, is probably located somewhere under the appropriate Rebel topics.  Also, holotables, although used for waging intergalactic war, have no allegiance to either main warring party and are thus classified under the Misc Blocks page.*
+**(Fully updated for 1.3.0)**
 
-Table of Contents:
+We try to keep this as updated and as clear as possible, but if you feel like this isn't updated or clear please let us know and we will make changes accordingly.  All information is separated and defined under the overall headings in the table of contents.      
+
+****
+
+*The information in this Wiki is split into blocks by the gray lines you can see above and below this paragraph.*  **The first block of every page is dedicated to special notes and F.A.Q.**  *All other blocks are arranged in order of increasing depth and any pages referenced that contain similar or relevant information can be seen highlighted in blue.*
+
+****
+
+Please see the [[ Recommended Play Settings, Useful Information, and Other Useful Mods ]] page for important information that will optimize and/or improve your use of PSWM.
+
+****
+
+**Table of Contents:**
 
 1. [[ Hyperdrives and Intergalactic Travel ]]    
    
 2. [[ Planets ]]   
+
+3. [[ Blocks ]]  
+     A.) [[ Ores ]]
+
+4. [[ Mobs ]]   
     
-3. [[ Structures and Loot ]]    
+5. [[ Structures ]]
+
+6. [[ Questing ]]    
+     A.) [[ The Quest Log ]]    
+     B.) [[ Holocrons ]]    
+     C.) [[ Quest Giving NPC's ]]        
+     D.) [[ Quartermasters ]]
+
+7. [[ NPC Interactions ]] (Non-Questing NPC's)       
+     A.) [[ Merchants ]]    
     
-4. [[ Weapons ]]    
+8. [[ Weapons ]]    
      A.) [[ Blasters ]]    
-     B.) [[ Melee Weapons (not Lightsabers) ]]    
+     B.) [[ Melee Weapons ]] (Not Lightsabers)   
      B.) [[ Lightsabers ]]    
 
-5. [[ Armors ]]    
-     A.) [[ Rebel Armors]]    
-     B.) [[ Imperial Armors]]    
+9. [[ Force Powers ]] 
+
+10. [[ Armors ]]    
+     A.) [[ Rebel Armors ]]    
+     B.) [[ Imperial Armors ]]    
      C.) [[ Jedi Robes ]]    
 
-6. [[ Mobs ]]    
-
-7. [[ Vehicles ]]    
-     A.) [[ Flying Vehicles]]    
-     B.) [[ Ground Vehicles]]    
-
-8. [[ Decoration/Special Blocks ]]    
-     A.) [[ Rebel Blocks]]    
-     B.) [[ Imperial Blocks]]    
-     C.) [[ Misc Blocks]]    
-
-9. [[ Foods ]]    
-
-10. [[ NPC Interaction ]]    
-     A.) [[ Merchants ]]    
-     B.) [[ NPC Questing ]]   
-
-11. [[ Force Powers ]] 
+11. [[ Vehicles ]]    
+     A.) [[ Flying Vehicles ]]    
+     B.) [[ Land Vehicles ]]    

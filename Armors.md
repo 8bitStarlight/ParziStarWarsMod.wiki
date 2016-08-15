@@ -1,9 +1,17 @@
-**Armors**
+#Armors#
 
-There are lots of armors across the galaxy for you to find and wear and for more information about specific types, please see the pages below.
+****
+
+*Please note that in 1.3, Jedi Robes are no longer required for the use of Force Powers.*
+
+****
+
+There are many different types of armor available for the player to use.  Please see the categories below for more information on each.
 
 [[ Rebel Armors ]]
 
 [[ Imperial Armors ]]
 
 [[ Jedi Robes ]]
+
+****
