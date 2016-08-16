@@ -8,7 +8,7 @@ There are a multitude of structures for the player to explore.  Each planet has 
 
 **Structure List**
 
-**1. Tatooine**
+**1. [Tatooine](http://parzivail.com/mods/tswm/images/maps/Tatooine%20Map.png)**
 
 * Mos Eisley: A wretched hive of scum and villainy and home to many traders and merchants.
 
