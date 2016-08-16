@@ -22,7 +22,7 @@ There are a multitude of structures for the player to explore.  Each planet has 
 
 * Sandcrawlers: The mobile home and workshop of the Jawas.
 
-**2. Hoth**
+**2. [Hoth](http://parzivail.com/mods/tswm/images/maps/Hoth%20Map.png)**
 
 * Echo Base (Rebel): A very large, hidden Rebel Base.
 
@@ -30,13 +30,13 @@ There are a multitude of structures for the player to explore.  Each planet has 
 
 * Imperial Outposts (Imperial): Forward Operating Bases for Imperial troops.
 
-**3. Yavin 4**
+**3. [Yavin 4](http://parzivail.com/mods/tswm/images/maps/Yavin%204%20Map.png)**
 
 * The Great Temple (Rebel): The Headquarters of the Rebels, an ancient temple built by the Massassis.
 
-* Temple Ruins (2 kinds): Small temples that have since been ruined by time.
+* Temple Ruins: Secret place and part of the Sith Questline.
 
-**4. Endor**
+**4. [Endor](http://parzivail.com/mods/tswm/images/maps/Endor%20Map.png)**
 
 * Imperial Headquarters (Imperial): The main base of the Empire.
 
@@ -46,19 +46,19 @@ There are a multitude of structures for the player to explore.  Each planet has 
 
 * Rebel Outposts (Rebel): Small outposts for the Rebel Commando Units.
 
-**4. Ilum**
+**5. [Ilum](http://parzivail.com/mods/tswm/images/maps/Ilum%20Map.png)**
 
 * Jedi Temple (Jedi): Where the last remaining Jedi go to harvest their Kyber Crystals.
 
-**5. Kashyyyk**
+**6. Kashyyyk**
 
 * Wookiee Villages: Home to the Wookiees.
 
-**6. Dagobah**
+**7. Dagobah**
 
 * Jedi Grand Master's Hut: Where the Jedi Grand Master lives secretly in exile.
 
-**7. Wild Space**
+**8. Wild Space**
 
 * Asteroids: Floating space debris
 
