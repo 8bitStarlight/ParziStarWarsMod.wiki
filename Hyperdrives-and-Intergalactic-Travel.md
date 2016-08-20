@@ -12,6 +12,8 @@
 
 **BE ADVISED: When switching dimensions in a ship, the ship will not immediately show up, you have to travel ~50ish blocks away and let the chunk unload and then come back in order for it to show up.  THIS IS NOT SOMETHING WE CAN FIX AT THE MOMENT, AND IT IS SOMETHING YOU WILL HAVE TO LIVE WITH.  THE MINECRAFT CODE REGARDING LOADING AND UNLOADING OF CHUNKS IS RIGID AND STUPID AND DOESN'T WANT TO COMPLY.**
 
+*See the very bottom of the page for the Tatooine Hyperdrive recipe*
+
 ****
 
 In order to travel to other [[ Planets ]], you will need a Hyperdrive for the respective planet and a ship.  Hyperdrives can be procured in 2 different ways:  Some Hyperdrives are given to you as part of a Questline, while all other non-quest based Hyperdrives can be bought from the Corellian Merchant in Mos Eisley.
