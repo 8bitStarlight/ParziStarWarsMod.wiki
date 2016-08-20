@@ -58,7 +58,7 @@ Once you have the required materials, you use the Lightsaber Forge in the Ilum J
 
 **Materials List:**
 
-1. **Magnetic Stabilizing Ring**
+1. **![Magnetic Stabilizing Ring](https://i.gyazo.com/dda83d62cd901b845239aaeea146691e.png)**
 
     1. Ingredients: 4 Exonium Ingots
     
