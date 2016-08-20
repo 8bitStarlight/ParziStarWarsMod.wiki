@@ -31,3 +31,21 @@ In order to see what planet your cursor is on, simply check the top left corner 
 When you are in the enlarged single planet screen, you can read a wealth of information about your selected planet.  A brief outline of the planet, the terrain, and inhabiting species are just a few of the informative categories that are included for the player to read.  You can also see if that planet has an affiliation. *(If it does have an affiliation, you will see ships from that faction circling the planet.  This is just an easy way to see the planetary affiliation quickly)*
 
 ****
+
+Tatooine Hyperdrive Recipe:
+
+[Link 1](https://i.gyazo.com/d4ba539deedc6f5e78866202c12834a0.png)
+
+[Link 2](https://i.gyazo.com/791583efb66e7f87f11f8eef6d26b85c.png)
+
+[Link 3](https://i.gyazo.com/a851b9f66faeda7a01a53370152a38ef.png)
+
+[Link 4 (Ingots are Rubindum)](https://i.gyazo.com/9e8113a1ec353d022b1310f7ff942701.png)
+
+[Link 5](https://i.gyazo.com/e345bef3d31fd9b34ee26522d6b6b16c.png)
+
+[Link 6](https://i.gyazo.com/07c1099350edfba389659b4e53f6465f.png)
+
+[Link 7](https://i.gyazo.com/78767109bd690ef4050e7d762c89a338.png)
+
+****
