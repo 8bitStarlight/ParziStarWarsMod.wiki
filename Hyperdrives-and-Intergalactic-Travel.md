@@ -8,11 +8,11 @@
 
 *You must have a Quest Log in order to change dimensions.*
 
-*Planet traveling does not require Hyperdrives in Creative Mode*
+*Planet traveling does not require Hyperdrives in Creative Mode.*
 
 **BE ADVISED: When switching dimensions in a ship, the ship will not immediately show up, you have to travel ~50ish blocks away and let the chunk unload and then come back in order for it to show up.  THIS IS NOT SOMETHING WE CAN FIX AT THE MOMENT, AND IT IS SOMETHING YOU WILL HAVE TO LIVE WITH.  THE MINECRAFT CODE REGARDING LOADING AND UNLOADING OF CHUNKS IS RIGID AND STUPID AND DOESN'T WANT TO COMPLY.**
 
-*See the very bottom of the page for the Tatooine Hyperdrive recipe*
+*See the very bottom of the page for the Tatooine Hyperdrive recipe.*
 
 ****
 
