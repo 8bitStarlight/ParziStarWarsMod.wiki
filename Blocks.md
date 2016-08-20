@@ -14,4 +14,6 @@ There are many custom blocks in PSWM.  Most are for decoration only but some ser
 
 3. Holotable: Blocks that create an in-world 3D topographical map of the surrounding area.  There are 4 sizes, and the maps are fully position-able on all 3 axes by right-clicking the block.
 
-4. 
+4. Lightsaber Forge: Where Lightsabers are built in Survival Mode.  See the [[ Lightsabers ]] page for more info.
+
+5. Crystal Compressor: 
