@@ -6,7 +6,7 @@
 
 **The Quest Log will remain with the player on death**
 
-*[Quest Log Recipe (Dust is Chromium)](https://i.gyazo.com/ecb45e4196fc5e297ff3dfb58837ad03.png)
+*[Quest Log Recipe (Dust is Chromium)](https://i.gyazo.com/ecb45e4196fc5e297ff3dfb58837ad03.png)*
 
 ****
 
