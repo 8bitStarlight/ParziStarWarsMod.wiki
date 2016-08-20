@@ -14,6 +14,8 @@ We try to keep this as updated and as clear as possible, but if you feel like th
 
 Please see the [[ Recommended Play Settings, Useful Information, and Other Useful Mods ]] page for important information that will optimize and/or improve your use of PSWM.
 
+Recipes are found as blue highlighted links throughout the wiki.
+
 ****
 
 **Table of Contents:**
