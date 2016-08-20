@@ -16,4 +16,4 @@ There are many custom blocks in PSWM.  Most are for decoration only but some ser
 
 4. Lightsaber Forge: Where Lightsabers are built in Survival Mode.  See the [[ Lightsabers ]] page for more info.
 
-5. Crystal Compressor: 
+5. Crystal Compressor: Blocks that take 3 synthetic crystal shards and make 1 full crystal.
