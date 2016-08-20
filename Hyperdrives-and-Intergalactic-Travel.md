@@ -42,7 +42,7 @@ Tatooine Hyperdrive Recipe:
 
 [Link 4 (Ingots are Rubindum)](https://i.gyazo.com/9e8113a1ec353d022b1310f7ff942701.png)
 
-[Link 5](https://i.gyazo.com/e345bef3d31fd9b34ee26522d6b6b16c.png)
+[Link 5 (Titanium and Chromium make Titanium-Chromium which is what the below ingots and blocks are)](https://i.gyazo.com/e345bef3d31fd9b34ee26522d6b6b16c.png)
 
 [Link 6](https://i.gyazo.com/07c1099350edfba389659b4e53f6465f.png)
 
