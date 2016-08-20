@@ -6,6 +6,8 @@
 
 *Sith Lightsabers, assembled as part of the Sith Questline, require a second set of materials separate from those used in the Jedi Questline.  Therefore, if you plan on becoming a Sith, take note of which Lightsaber you want for both the Jedi and Sith Questlines (you must build a Jedi Lightsaber before gaining access to the Sith Questline), and make sure to gather all the necessary materials for your Sith Lightsaber at the same time that you gather the materials for your Jedi Lightsaber.  You will still have to quest for the Synthetic Crystal Shards, but that will make the Shards the only thing you need in order to build your Sith Lightsaber.*
 
+*Crystal Compressors take 3 shards and make 1 full crystal.  They are only found in 1 specific, hidden place.*
+
 *There is no limit to the amount of Jedi Lightsabers that you can make as long as you gather all the needed materials.  You can only assemble 2 Single Bladed Sith Lightsabers or 1 Double Bladed Sith Lightsaber however, because of the limited number of Synthetic Crystal Shards in the galaxy.*
 
 ****
