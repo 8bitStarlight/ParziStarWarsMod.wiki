@@ -4,7 +4,7 @@
 
 *All flying vehicles fire lasers, have Hover Mode, and fly at roughly the same speed save for the exception of the Interceptors*
 
-***Hover Mode is defaulted to on when first entering a ship***
+***HOVER MODE IS DEFAULTED TO ON WHEN FIRST ENTERING A SHIP.***
 
 *The only vehicles will special weapons besides the standard lasers are the X-Wing (Proton Torpedoes), the Y-Wing (Bombs), and the TIE Bomber (Bombs)*
 
