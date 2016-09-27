@@ -29,8 +29,8 @@
 5. [[ Постройки ]]
 
 6. [[ Квесты ]]    
-     A.) [[ The Quest Log ]]    
-     B.) [[ Holocrons ]]    
+     A.) [[ История квестов ]]    
+     B.) [[ Холокрон ]]    
      C.) [[ Quest Giving NPC's ]]        
      D.) [[ Quartermasters ]]
 
