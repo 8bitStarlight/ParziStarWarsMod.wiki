@@ -35,7 +35,7 @@
      D.) [[ Quartermasters ]]
 
 7. [[ NPC Interactions ]] (Non-Questing NPC's)       
-     A.) [[ Merchants ]]    
+     A.) [[ Торговцы ]]    
     
 8. [[ Оружие ]]    
      A.) [[ Бластеры ]]    
