@@ -1,21 +1,21 @@
 ****
 
-Feel free to use PSWM in a Modpack, a Youtube video, or anything else **with proper credit.**
+Можно свободно использовать PSWM в сборках, в видео на Youtube, или где-либо ещё **с правильным упоминанием о моде.**
 
-**Proper credit means a mention of Parzi's Star Wars Mod, and a link to our Minecraft Forum page or our website.**
+**Правильное упоминание о Parzi в Star Wars Mod представляет собой ссылку на страницу мода на форуме Minecraft Forum или ссылку на сайт parzivail.com/mods/tswm/**
 
-We appreciate your cooperation, support, and for using our mod in the first place.
+Авторы поощряют кооперацию, поддержку, и использование мода в первую очередь.
 
 ****
 
-License:
+Лицензия:
 
 Parzi's Star Wars Mod
 
-Code and assets Copyleft 2015-2016 Colby Newman and Weston Miller
+Код и прочие активы Copyleft 2015-2016 Colby Newman and Weston Miller
 
-Star Wars references and information Copyright (C) Lucasfilm LTD.
+Отсылки к Star Wars и информация Copyright (C) Lucasfilm LTD.
 
 ****
 
-*License can also be found on it's own page in this repository*
+*С лицензией вы можете ознакомиться на отдельной странице в основной ветке мода*
