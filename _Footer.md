@@ -1,4 +1,4 @@
-*All content subject to change at any time and may not be fully accurate at the time of new version releases.*    
+*Все содержание может быть изменено в любое время и может не полностью совпадать с выпусками новых версий.*    
     
     
 *Canonicity Disclaimer:*    
