@@ -1,6 +1,8 @@
 # **Описание мода Parzi's Star Wars Mod**
 Приветствую поклонников Звёздных войн и хочу представить Вам перевод оригинального описания мода.
+
 Оригинальное описание (на английском)-  [ParziStarWarsMod/wiki](https://github.com/Parzivail-Modding-Team/ParziStarWarsMod/wiki)
+
 Справка актуальна для версии 1.3.0
 
 Для просмотра страниц воспользуйтесь ссылками ниже, или меню справа --->
@@ -15,18 +17,18 @@
 
 **Содержание:**
 
-1. [[ Hyperdrives and Intergalactic Travel ]]    
+1. [[ Гипердвигатели и путешествия по Галактике ]]    
    
-2. [[ Planets ]]   
+2. [[ Планеты ]]   
 
-3. [[ Blocks ]]  
-     A.) [[ Ores ]]
+3. [[ Блоки ]]  
+     A.) [[ Руды ]]
 
-4. [[ Mobs ]]   
+4. [[ Мобы ]]   
     
-5. [[ Structures ]]
+5. [[ Постройки ]]
 
-6. [[ Questing ]]    
+6. [[ Квесты ]]    
      A.) [[ The Quest Log ]]    
      B.) [[ Holocrons ]]    
      C.) [[ Quest Giving NPC's ]]        
@@ -35,18 +37,18 @@
 7. [[ NPC Interactions ]] (Non-Questing NPC's)       
      A.) [[ Merchants ]]    
     
-8. [[ Weapons ]]    
-     A.) [[ Blasters ]]    
-     B.) [[ Melee Weapons ]] (Not Lightsabers)   
-     B.) [[ Lightsabers ]]    
+8. [[ Оружие ]]    
+     A.) [[ Бластеры ]]    
+     B.) [[ Ближнего боя ]] (Not Lightsabers)   
+     B.) [[ Световые мечи ]]    
 
-9. [[ Force Powers ]] 
+9. [[ Использование Силы ]] 
 
-10. [[ Armors ]]    
+10. [[ Броня ]]    
      A.) [[ Rebel Armors ]]    
      B.) [[ Imperial Armors ]]    
      C.) [[ Jedi Robes ]]    
 
-11. [[ Vehicles ]]    
-     A.) [[ Flying Vehicles ]]    
-     B.) [[ Land Vehicles ]]    
+11. [[ Техника ]]    
+     A.) [[ Звездолёты ]]    
+     B.) [[ Наземная техника ]]    
