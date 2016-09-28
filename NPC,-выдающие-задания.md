@@ -1,4 +1,4 @@
-#Quest Giving NPC's#
+#NPC, выдающие задания#
 
 ****
 
