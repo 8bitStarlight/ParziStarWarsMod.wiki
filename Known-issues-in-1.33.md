@@ -7,8 +7,10 @@ _We'll add the quest dialog to the translate repo_
 
 
 
-### 02. jedi ability "mutation"
-using jedi ability "mutation" on player chests (that causes all items in chest throws on the ground) and other (WorldGuard plugin)
+### 02. Jedi ability "mutation"
+When jedi using ability "mutation" on players chest, all items from chest are being thrown on the ground 
+It causes to no privacy on server - it is bad
+(WorldGuard plugin)
 
 
 
