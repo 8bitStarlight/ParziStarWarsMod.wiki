@@ -1,14 +1,14 @@
+## 1. Сoin shortage
 When we about 2 month (average online 40 players) - there where no imperial credits on planets, because players find and clear all dungeons. No imperial credits - no purchase from Tatooine merchants, no starships, hyperdrives and so on. New players who joined server after 2 month from server opening have no chance to play...
 Our solution was to add chests that sell imerial credits (in 1.2.1).
 
 Have you any suggestions about life time of dungeons and economy? Maybe some autorefresh (imperial credits in dungeons), or something else (like some work for players or unlimited quests that can bring imperial credits to player.
 Our goal is to create a server with long lifetime (about 1 year)...
----
-And one more question  :) 
-How can player have own starship, if there are many spawners of starships and other vehicles on the planets. What is the reason to buy it from merchants, if player can get it free from spawners (structures on many planets) at any moment?
+
+Parzi:
+_The questing system in 1.3 (current version 1.3.3) allows for the first wave of questing which is how players get credits since there the loot chests in-world aren't replenished once they are emptied. The amount of quests and new questlines will be expanded throughout the forthcoming releases._
 
 
-The questing system in 1.3 (current version 1.3.3) allows for the first wave of questing which is how players get credits since there the loot chests in-world aren't replenished once they are emptied. The amount of quests and new questlines will be expanded throughout the forthcoming releases. As for ships, yes they are in the world, but you cannot get in them without a certain set of prerequisites which are tied to quests and/or credits. You have to buy licenses to use ships/speeders and all rebel and imperial ships cannot be used until progressing through enough of the questline until the option to buy the license is available. How ships are bought/used will keep being refined with future releases, but the license system will probably continue to be the basis of it.
 
 
 Thank you for reply!
@@ -47,3 +47,11 @@ And many another situations like this: player should accomplish his quest, but h
 4) Can you publish frequency of each ore appearing on the planets? I need it to balance prices in server shop.
 
 5) There is a bug/dupe with non-waterproof lightsabers. If i have 1 non-waterproof lightsaber in my inventory and any other item in my hand - and jump to the water - item in my hand is replaced with copy of my non-waterproof lightsaber.
+
+
+## 99. Starships
+And one more question  :) 
+How can player have own starship, if there are many spawners of starships and other vehicles on the planets. What is the reason to buy it from merchants, if player can get it free from spawners (structures on many planets) at any moment?
+
+
+ As for ships, yes they are in the world, but you cannot get in them without a certain set of prerequisites which are tied to quests and/or credits. You have to buy licenses to use ships/speeders and all rebel and imperial ships cannot be used until progressing through enough of the questline until the option to buy the license is available. How ships are bought/used will keep being refined with future releases, but the license system will probably continue to be the basis of it.
