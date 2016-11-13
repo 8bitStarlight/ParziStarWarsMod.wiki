@@ -1,4 +1,4 @@
-## 1. Сoin shortage
+## 01. Сoin shortage
 When we about 2 month (average online 40 players) - there where no imperial credits on planets, because players find and clear all dungeons. No imperial credits - no purchase from Tatooine merchants, no starships, hyperdrives and so on. New players who joined server after 2 month from server opening have no chance to play...
 Our solution was to add chests that sell imerial credits (in 1.2.1).
 
@@ -9,15 +9,16 @@ Parzi:
 _The questing system in 1.3 (current version 1.3.3) allows for the first wave of questing which is how players get credits since there the loot chests in-world aren't replenished once they are emptied. The amount of quests and new questlines will be expanded throughout the forthcoming releases._
 
 
+## 02. Translation
+Language file does not contain quest dialogs. 
+Language file does not contain hyperdrive block buttons text ("Navcom Navigate" and "Jump").
+
+Parzi:
+_We'll add the quest dialog to the translate repo_
 
 
-Thank you for reply!
-The more I play 1.33 on server, there are more questions is appearing =)
-1)
-Language file that I have translated into russian language does not contain quest dialogs. How can I help our server players to understand what to do in the quests? If they starts to send me screenshots of every quest to translate - it gets me be crazy. Please, can you send me questline code (my e-mail kaifoflife@bk.ru) 
-I can translate it and help players to go throught quests. I need a piece of code with dialogues quests
-
-2) Where can I read what is the current mission that I should accomplish? 
+### 03 No info about current quest progress
+Where can I read what is the current mission that I should accomplish? 
 "Quest log" item can not help =)
 
 3)
