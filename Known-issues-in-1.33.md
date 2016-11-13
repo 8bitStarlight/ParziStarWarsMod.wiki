@@ -36,9 +36,13 @@ There is a bug with jedi robes: if some player (Player1) fire snowball to anothe
 You say that there are no way to get jetpack (Baunty Hunter armour) in 1.33, but players love this armour, cause they can fly without VIP status on the server. How will players gets this armour in 1.4 ? 
 
 
+### 08 bug/dupe with non-waterproof lightsabers
+There is a bug/dupe with non-waterproof lightsabers. If i have 1 non-waterproof lightsaber in my inventory and any other item in my hand - and jump to the water - item in my hand is replaced with copy of my non-waterproof lightsaber.
 
-5) There is a bug/dupe with non-waterproof lightsabers. If i have 1 non-waterproof lightsaber in my inventory and any other item in my hand - and jump to the water - item in my hand is replaced with copy of my non-waterproof lightsaber.
+### 09 bug/dupe with all lightsabers
+If player fast push "open lightsaber" ("O") and drop item ("Q") - hi have one lightsaver in the inventory and second lightsaber - on the ground.
 
+# All other not critical sugguestions
 
 ## 99. Starships
 And one more question  :) 
