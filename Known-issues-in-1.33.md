@@ -8,8 +8,11 @@ _We'll add the quest dialog to the translate repo_
 
 
 ### 02. Jedi ability "mutation"
-When jedi using ability "mutation" on players chest, all items from chest are being thrown on the ground 
+1) When jedi using ability "mutation" on players chest, all items from chest are being thrown on the ground 
 It causes to no privacy on server - it is bad
+
+2) When jedi using ability "mutation" on the sign (item "sign") whith some text, all text become erased and we have cleared sign at the end. All out signs on spawn point and on the warp's are cleared by players. This bug is annoying
+
 (WorldGuard plugin)
 
 
@@ -27,7 +30,7 @@ If player fast push "open lightsaber" ("O") and drop item ("Q") - hi have one li
 
 
 ### 05. Blasters and private territories
-firing in private territories, 
+All blasters can firing in private territories. In markets, on the spawn point, in players private regions and etc. Need to fix it: blasters should be like bows: no damage in no-pvp zones (territories). 
 
 
 ### 06. Blasters and frames
