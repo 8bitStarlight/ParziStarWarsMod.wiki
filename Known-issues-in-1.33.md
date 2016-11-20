@@ -15,18 +15,20 @@ It causes to no privacy on server - it is bad
 
 (WorldGuard plugin)
 
+Please, create some option in server settings to disable this ability to all players
 
 
 
 ### 03. bug/dupe with non-waterproof lightsabers
 There is a bug/dupe with non-waterproof lightsabers. If i have 1 non-waterproof lightsaber in my inventory and any other item in my hand - and jump to the water - item in my hand is replaced with copy of my non-waterproof lightsaber.
 
-
+Please, create some option in server settings to disable this ability (set waterproof always "enabled" on all lightsabers) to all players.
 
 
 ### 04. bug/dupe with all lightsabers
 If player fast push "open lightsaber" ("O") and drop item ("Q") - hi have one lightsaver in the inventory and second lightsaber - on the ground.
 
+Please, create some option in server settings to disable this ability (on/off lightsabers) to all players. This prevents dupe.
 
 
 ### 05. Blasters and private territories
