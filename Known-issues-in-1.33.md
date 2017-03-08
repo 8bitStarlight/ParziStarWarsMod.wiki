@@ -43,14 +43,11 @@ blasters can destroy frames (pictures) on the walls with items on it. It does no
 There is a bug with jedi robes: if some player (Player1) fire snowball to another player (Player2) than wearing jedi robe - Player2 become invincible with 0 lives and loose ability to open his inventory or take any items from the ground. /kill also doesn't work on Player2. Player2 have to delete his account and register new one... >.< We can't find any other way...
 
 ### 08. Сoin shortage
-When we about 2 month (average online 40 players) - there where no imperial credits on planets, because players find and clear all dungeons. No imperial credits - no purchase from Tatooine merchants, no starships, hyperdrives and so on. New players who joined server after 2 month from server opening have no chance to play...
-Our solution was to add chests that sell imerial credits (in 1.2.1).
+When we played about 2 month (average online is 40 players everyday) - there was no imperial credits on planets, because players find and clear all dungeons. No imperial credits - no purchase from Tatooine merchants, no starships, hyperdrives and so on. New players who joined server after 2 month from server opening have no chance to play... Our solution was to add chests that sell imperial credits (in 1.2.1).
 
-Have you any suggestions about life time of dungeons and economy? Maybe some autorefresh (imperial credits in dungeons), or something else (like some work for players or unlimited quests that can bring imperial credits to player.
-Our goal is to create a server with long lifetime (about 1 year)...
+Have you any suggestions about life time of dungeons and economy? Maybe some auto refresh (imperial credits in dungeons), or something else (like some work for players or unlimited quests that can bring imperial credits to player. Our goal is to create a server with long lifetime (about 1 year)...
 
-Parzi:
-_The questing system in 1.3 (current version 1.3.3) allows for the first wave of questing which is how players get credits since there the loot chests in-world aren't replenished once they are emptied. The amount of quests and new questlines will be expanded throughout the forthcoming releases._
+Parzi: The questing system in 1.3 (current version 1.3.3) allows for the first wave of questing which is how players get credits since there the loot chests in-world aren't replenished once they are emptied. The amount of quests and new questlines will be expanded throughout the forthcoming releases.
 
 
 ### 09. No info about current quest progress
